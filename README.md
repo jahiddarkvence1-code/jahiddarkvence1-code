@@ -1,20 +1,16 @@
 <p align="center">
-  <img src="./assets/hero-3d.svg" alt="DarkVence, software company and digital marketing agency" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080b,100:d9b46a&height=230&section=header&text=DarkVence&fontSize=68&fontColor=ffffff&animation=fadeIn" width="100%" alt="DarkVence">
 </p>
 
-<h3 align="center">We design, build and grow digital products.</h3>
-
-<p align="center">DarkVence is a software company and digital marketing agency.</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=D9B46A&center=true&vCenter=true&width=600&lines=Software+Company;Digital+Marketing+Agency;Websites+%7C+Mobile+Apps+%7C+CRM" alt="Software company and digital marketing agency">
+</p>
 
 <p align="center">
   <a href="https://darkvence.com"><img src="https://img.shields.io/badge/Visit_darkvence.com-d9b46a?style=for-the-badge" alt="Visit darkvence.com"></a>
 </p>
 
 ## What we do
-
-<p align="center">
-  <img src="./assets/services-3d.svg" alt="Websites, mobile apps, custom software and digital marketing" width="100%">
-</p>
 
 | Software development | Digital marketing |
 |---|---|
@@ -29,20 +25,8 @@
 ![Next.js](https://img.shields.io/badge/Next.js-111116?style=flat-square&logo=nextdotjs&logoColor=d9b46a)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111116?style=flat-square&logo=typescript&logoColor=d9b46a)
 ![Node.js](https://img.shields.io/badge/Node.js-111116?style=flat-square&logo=nodedotjs&logoColor=d9b46a)
-![Express](https://img.shields.io/badge/Express-111116?style=flat-square&logo=express&logoColor=d9b46a)
 ![MongoDB](https://img.shields.io/badge/MongoDB-111116?style=flat-square&logo=mongodb&logoColor=d9b46a)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-111116?style=flat-square&logo=tailwindcss&logoColor=d9b46a)
-
-## How we work
 
 <p align="center">
-  <img src="./assets/process-3d.svg" alt="Discover, design, build and grow" width="100%">
-</p>
-
-## Work with us
-
-Have a project in mind? Visit **[darkvence.com](https://darkvence.com)**.
-
-<p align="center">
-  <img src="./assets/wave-3d.svg" alt="Animated 3D wave" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d9b46a,100:08080b&height=120&section=footer" width="100%" alt="">
 </p>
