@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-gold.svg" alt="DarkVence, software company and digital marketing agency" width="100%">
+  <img src="./assets/hero-3d.svg" alt="DarkVence, software company and digital marketing agency" width="100%">
 </p>
 
 <h3 align="center">We design, build and grow digital products.</h3>
@@ -13,7 +13,7 @@
 ## What we do
 
 <p align="center">
-  <img src="./assets/services-gold.svg" alt="Websites, mobile apps, custom software and digital marketing" width="100%">
+  <img src="./assets/services-3d.svg" alt="Websites, mobile apps, custom software and digital marketing" width="100%">
 </p>
 
 | Software development | Digital marketing |
@@ -35,14 +35,14 @@
 
 ## How we work
 
-| Discover | Design | Build | Grow |
-|:---:|:---:|:---:|:---:|
-| Understand your goals | Plan the experience | Develop and test | Market and improve |
-
-## Founder
-
-**Jahid Hossain**, Full Stack Developer
+<p align="center">
+  <img src="./assets/process-3d.svg" alt="Discover, design, build and grow" width="100%">
+</p>
 
 ## Work with us
 
 Have a project in mind? Visit **[darkvence.com](https://darkvence.com)**.
+
+<p align="center">
+  <img src="./assets/wave-3d.svg" alt="Animated 3D wave" width="100%">
+</p>
