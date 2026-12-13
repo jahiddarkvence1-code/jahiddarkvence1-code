@@ -1,35 +1,48 @@
-# 👋 Hey, I'm Jahid Hossain
+<p align="center">
+  <img src="./assets/hero-gold.svg" alt="DarkVence, software company and digital marketing agency" width="100%">
+</p>
 
-### Full Stack Developer | Founder of DarkVence
+<h3 align="center">We design, build and grow digital products.</h3>
 
-🚀 Building modern web applications, scalable software, and digital solutions.
+<p align="center">DarkVence is a software company and digital marketing agency.</p>
 
-- 💻 Working with React, Next.js, Node.js & TypeScript
-- ⚡ Building full-stack applications and automation systems
-- 🏢 Building **DarkVence** — Full-Service Digital & Software Agency
-- 🎯 Focused on learning, building, and growing every day
+<p align="center">
+  <a href="https://darkvence.com"><img src="https://img.shields.io/badge/Visit_darkvence.com-d9b46a?style=for-the-badge" alt="Visit darkvence.com"></a>
+</p>
 
-### 🛠️ Tech Stack
+## What we do
 
-**Frontend:** React.js, Next.js, TypeScript, JavaScript, Tailwind CSS
+<p align="center">
+  <img src="./assets/services-gold.svg" alt="Websites, mobile apps, custom software and digital marketing" width="100%">
+</p>
 
-**Backend:** Node.js, Express.js, REST APIs
+| Software development | Digital marketing |
+|---|---|
+| Business websites and web apps | Search engine optimization (SEO) |
+| Mobile applications | Social media marketing |
+| CRM, CMS and custom software | Paid advertising campaigns |
+| APIs and automation | Content and branding |
 
-**Database:** MongoDB, Mongoose
+## Tech stack
 
-**Tools:** Git, GitHub, VS Code, Postman
+![React](https://img.shields.io/badge/React-111116?style=flat-square&logo=react&logoColor=d9b46a)
+![Next.js](https://img.shields.io/badge/Next.js-111116?style=flat-square&logo=nextdotjs&logoColor=d9b46a)
+![TypeScript](https://img.shields.io/badge/TypeScript-111116?style=flat-square&logo=typescript&logoColor=d9b46a)
+![Node.js](https://img.shields.io/badge/Node.js-111116?style=flat-square&logo=nodedotjs&logoColor=d9b46a)
+![Express](https://img.shields.io/badge/Express-111116?style=flat-square&logo=express&logoColor=d9b46a)
+![MongoDB](https://img.shields.io/badge/MongoDB-111116?style=flat-square&logo=mongodb&logoColor=d9b46a)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-111116?style=flat-square&logo=tailwindcss&logoColor=d9b46a)
 
-### 🚀 Current Focus
+## How we work
 
-- Building DarkVence CRM
-- Developing scalable web applications
-- Exploring AI automation
+| Discover | Design | Build | Grow |
+|:---:|:---:|:---:|:---:|
+| Understand your goals | Plan the experience | Develop and test | Market and improve |
 
-### 📫 Connect With Me
+## Founder
 
-- GitHub: https://github.com/jahiddarkvence1-code
-- Website: https://darkvence.com
+**Jahid Hossain**, Full Stack Developer
 
----
+## Work with us
 
-⭐ Dream Big. Work Hard. Stay Consistent.
+Have a project in mind? Visit **[darkvence.com](https://darkvence.com)**.
